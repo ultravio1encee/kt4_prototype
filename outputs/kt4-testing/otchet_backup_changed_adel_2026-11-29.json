@@ -1,0 +1,23 @@
+{
+  "archive": "backup_changed.zip",
+  "control_json": "control.json",
+  "generated_at": "2026-11-29T15:48:10+03:00",
+  "files": [
+    {
+      "path": "docs/report.txt",
+      "status": "Изменен",
+      "expected_size": 5,
+      "actual_size": 5,
+      "expected_sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "actual_sha256": "486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7"
+    },
+    {
+      "path": "config/settings.txt",
+      "status": "Совпадает",
+      "expected_size": 5,
+      "actual_size": 5,
+      "expected_sha256": "486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7",
+      "actual_sha256": "486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7"
+    }
+  ]
+}
