@@ -60,7 +60,7 @@ class CheckerTests(unittest.TestCase):
             "docs/report.txt": b"world",
             "config/settings.txt": b"world",
         })
-        self.assertEqual(statuses["docs/report.txt"], "Изменён")
+        self.assertEqual(statuses["docs/report.txt"], "Изменен")
         self.assertEqual(statuses["config/settings.txt"], "Совпадает")
 
     def test_extra_file(self):
